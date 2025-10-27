@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina Pure",
+    "capacity": 1.0,
+    "material": "Plastic (PET)",
+    "price": 1.20,
+    "color": "Transparent",
+    "img": "https://images.unsplash.com/photo-1600181953283-3c831c8e5f49?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 2,
+    "brand": "Hydro Flask",
+    "capacity": 0.75,
+    "material": "Stainless Steel",
+    "price": 34.99,
+    "color": "Black",
+    "img": "https://images.unsplash.com/photo-1590080875831-70c9a6a229b1?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 3,
+    "brand": "Nalgene Wide Mouth",
+    "capacity": 1.0,
+    "material": "BPA-Free Plastic",
+    "price": 12.99,
+    "color": "Blue",
+    "img": "https://images.unsplash.com/photo-1621263764753-ff05a281ee1f?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 4,
+    "brand": "S’well Traveler",
+    "capacity": 0.5,
+    "material": "Stainless Steel",
+    "price": 25.00,
+    "color": "White Marble",
+    "img": "https://images.unsplash.com/photo-1581579186989-5d1a9f1b58a3?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 5,
+    "brand": "CamelBak Eddy+",
+    "capacity": 0.6,
+    "material": "Tritan Plastic",
+    "price": 15.00,
+    "color": "Purple",
+    "img": "https://images.unsplash.com/photo-1619718186438-0d1c0ec0a5b3?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 6,
+    "brand": "Contigo Autoseal Chill",
+    "capacity": 0.7,
+    "material": "Stainless Steel",
+    "price": 19.99,
+    "color": "Silver",
+    "img": "https://images.unsplash.com/photo-1590080875831-70c9a6a229b1?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 7,
+    "brand": "ThermoFlask Double Wall",
+    "capacity": 1.2,
+    "material": "Stainless Steel",
+    "price": 28.50,
+    "color": "Navy Blue",
+    "img": "https://images.unsplash.com/photo-1600181953283-3c831c8e5f49?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 8,
+    "brand": "Brita Premium Filtering Bottle",
+    "capacity": 0.6,
+    "material": "Plastic (BPA-Free)",
+    "price": 22.00,
+    "color": "Teal",
+    "img": "https://images.unsplash.com/photo-1621263764753-ff05a281ee1f?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 9,
+    "brand": "Takeya Originals",
+    "capacity": 1.0,
+    "material": "Stainless Steel",
+    "price": 24.99,
+    "color": "Gray",
+    "img": "https://images.unsplash.com/photo-1581579186989-5d1a9f1b58a3?auto=format&fit=crop&w=400&q=80"
+  },
+  {
+    "id": 10,
+    "brand": "Simple Modern Summit",
+    "capacity": 0.95,
+    "material": "Stainless Steel",
+    "price": 27.99,
+    "color": "Mint Green",
+    "img": "https://images.unsplash.com/photo-1619718186438-0d1c0ec0a5b3?auto=format&fit=crop&w=400&q=80"
+  }
+]
